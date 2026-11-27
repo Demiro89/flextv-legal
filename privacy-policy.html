@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Politique de confidentialité — FlexTV (FlexTV Studio)</title>
+  <meta name="description" content="Politique de confidentialité officielle de FlexTV (com.flextvplayer.app), lecteur multimédia IPTV 100 % local édité par FlexTV Studio." />
+  <style>
+    :root {
+      --bg-deep: #0D1220;
+      --bg-card: #151E32;
+      --bg-elevated: #1C2842;
+      --border: rgba(164, 185, 218, 0.18);
+      --accent: #1AD9C8;
+      --accent-warm: #F5B841;
+      --text-primary: #F4F8FC;
+      --text-secondary: #C3CFE4;
+      --text-muted: #8FA2C0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: radial-gradient(circle at top right, #162542 0%, var(--bg-deep) 55%);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.68;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 28px 24px;
+      margin-bottom: 24px;
+    }
+    .kicker {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      line-height: 1.2;
+      margin-bottom: 10px;
+    }
+    .meta {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+    .notice-box {
+      margin-top: 18px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(245, 184, 65, 0.1);
+      border: 1px solid rgba(245, 184, 65, 0.42);
+      color: var(--text-primary);
+      font-size: 0.94rem;
+    }
+    section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      color: var(--accent);
+      font-size: 1.18rem;
+      margin-bottom: 12px;
+    }
+    p {
+      color: var(--text-secondary);
+      margin-bottom: 10px;
+    }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      padding-left: 20px;
+      color: var(--text-secondary);
+      margin: 8px 0 4px;
+    }
+    li { margin-bottom: 6px; }
+    strong { color: var(--text-primary); }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    .en-summary {
+      border-color: rgba(26, 217, 200, 0.35);
+      background: linear-gradient(180deg, rgba(26, 217, 200, 0.06), var(--bg-card));
+    }
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="kicker">FlexTV Studio · Conformité RGPD &amp; Google Play</div>
+      <h1>Politique de confidentialité — FlexTV</h1>
+      <p class="meta">
+        Application : <strong>FlexTV</strong> (<code>com.flextvplayer.app</code>) · Version : <strong>1.1.0</strong><br />
+        Éditeur : <strong>FlexTV Studio (OUARZAZI SAID EI)</strong> · SIRET : <strong>104 981 014 00012</strong><br />
+        Domiciliation : <strong>4 RUE DES ACACIAS, 89200 AVALLON, FRANCE</strong> · Contact RGPD : <a href="mailto:novateurlabeille@gmail.com">novateurlabeille@gmail.com</a>
+      </p>
+      <div class="notice-box">
+        <strong>Neutralité technique :</strong> FlexTV est exclusivement un lecteur multimédia client (M3U, M3U8, Xtream Codes, XMLTV).
+        L’application ne fournit, n’héberge, ne vend et ne recommande aucune chaîne TV, aucun film, aucune série ni aucun abonnement IPTV.
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Fonctionnement 100 % local — Aucune collecte de données personnelles</h2>
+      <p>
+        FlexTV fonctionne de manière autonome sur votre téléphone, tablette, Android TV ou Google TV.
+        <strong>FlexTV Studio ne collecte, ne stocke sur aucun serveur tiers, ne vend et ne partage aucune donnée personnelle</strong>
+        à des fins publicitaires, commerciales ou analytiques.
+      </p>
+      <ul>
+        <li>Aucune publicité intégrée et aucun SDK publicitaire ou de suivi comportemental (zéro tracker tiers).</li>
+        <li>Aucune création de compte en ligne requise pour utiliser l’application.</li>
+        <li>Vos playlists, chaînes, favoris, historiques de lecture, reprises VOD/Séries, profils du foyer et réglages demeurent exclusivement sur votre appareil (base locale SQLite/Room et préférences privées DataStore).</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Sécurité, chiffrement local et sauvegardes</h2>
+      <ul>
+        <li><strong>Chiffrement matériel :</strong> les URLs sensibles de playlists et identifiants Xtream Codes saisis par l’utilisateur sont chiffrés localement sur l’appareil à l’aide d’AndroidKeyStore en <strong>AES-256-GCM</strong>.</li>
+        <li><strong>Code PIN parental :</strong> le code PIN local à 4 chiffres est haché via <strong>PBKDF2-HMAC-SHA256</strong> (65 536 itérations avec sel aléatoire) et n’est jamais stocké en clair.</li>
+        <li><strong>Sauvegardes cloud désactivées :</strong> l’application désactive explicitement les sauvegardes cloud automatiques Android (<code>allowBackup="false"</code>) afin d’éviter toute exportation involontaire de vos identifiants.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Connexions réseau effectuées par l’application</h2>
+      <p>FlexTV n’établit que les connexions réseau strictement nécessaires aux actions déclenchées par l’utilisateur :</p>
+      <ul>
+        <li><strong>Sources configurées par l’utilisateur :</strong> téléchargement des playlists M3U/XMLTV, requêtes Xtream Codes et lecture des flux vidéo/logos directement depuis les serveurs choisis par l’utilisateur.</li>
+        <li><strong>Enrichissement public facultatif (désactivé par défaut) :</strong> si l’utilisateur l’active volontairement dans les Paramètres, seuls des titres génériques de programmes peuvent être interrogés auprès de services publics de métadonnées (<code>wikipedia.org</code>, <code>upload.wikimedia.org</code>) et du répertoire public de logos/chaînes (<code>iptv-org.github.io</code>), sans aucun flux vidéo ni transmission d’identifiant ou d’URL de playlist.</li>
+        <li><strong>Google Cast / Appairage local QR :</strong> fonctionnement sur le réseau domestique local uniquement, à l’initiative de l’utilisateur.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Abonnement facultatif FlexTV Pro (Google Play Billing)</h2>
+      <p>
+        FlexTV propose un abonnement facultatif <strong>FlexTV Pro (9,99 € / an ou tarif localisé affiché par Google Play, avec 7 jours d’essai gratuit)</strong> traité exclusivement par
+        <strong>Google Play Billing</strong>. À l’issue des 7 jours d’essai gratuit, l’essai est automatiquement converti en abonnement annuel renouvelable automatiquement au tarif affiché dans Google Play, sauf résiliation avant la fin de la période d’essai.
+        FlexTV Studio n’a jamais accès à vos coordonnées bancaires ni à votre moyen de paiement ; Google Play communique uniquement l’état de validation de votre droit d’accès sur votre appareil.
+        Vous pouvez gérer ou résilier votre abonnement à tout moment depuis votre compte Google Play.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. Permissions Android utilisées</h2>
+      <ul>
+        <li><code>INTERNET</code> et <code>ACCESS_NETWORK_STATE</code> : lecture des flux multimédias et import des playlists fournies par l’utilisateur.</li>
+        <li><code>MODIFY_AUDIO_SETTINGS</code> : réglages audio du lecteur (mode Audio Nuit et bascule sonore Multi-View).</li>
+        <li><code>CAMERA</code> (uniquement sur smartphone/tablette) : lecture locale du QR Code d’appairage vers Android TV pour transférer une source sur le réseau domestique, sans aucun enregistrement, stockage ni envoi d’image ou de flux caméra.</li>
+      </ul>
+      <p>FlexTV ne demande aucun accès aux contacts, à la localisation GPS, au microphone ni aux fichiers personnels hors sélection manuelle par l’utilisateur.</p>
+    </section>
+
+    <section>
+      <h2>6. Vos droits RGPD (Règlement UE 2016/679 — Art. 15 à 17)</h2>
+      <p>
+        Parce que toutes vos données sont stockées uniquement en local sur votre appareil, vous gardez un contrôle immédiat et complet :
+      </p>
+      <ul>
+        <li><strong>Effacement complet en un clic (Art. 17) :</strong> ouvrez <em>Paramètres &gt; Paramètres globaux &gt; « Effacer toutes mes données (RGPD) »</em> pour supprimer immédiatement toutes les playlists, identifiants chiffrés, historiques, favoris, profils personnalisés, caches logos/EPG et préférences.</li>
+        <li><strong>Désinstallation :</strong> la désinstallation de FlexTV supprime également l’intégralité de la base locale.</li>
+        <li><strong>Contact DPO / Support :</strong> <a href="mailto:novateurlabeille@gmail.com">novateurlabeille@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <section class="en-summary" lang="en">
+      <h2>English Summary (For International Google Play Reviewers)</h2>
+      <p>
+        <strong>FlexTV</strong> (<code>com.flextvplayer.app</code>), published by <strong>FlexTV Studio (OUARZAZI SAID EI, SIRET 104 981 014 00012, 4 RUE DES ACACIAS, 89200 AVALLON, FRANCE)</strong>, is a strictly neutral,
+        client-side IPTV media player (M3U / M3U8 / Xtream Codes / XMLTV). It does <strong>not</strong> include, host, sell, or provide any TV channels,
+        movies, series, or copyrighted streams.
+      </p>
+      <ul>
+        <li><strong>100% Local Processing:</strong> Zero third-party analytics, zero ads, zero tracking, and zero developer-hosted user data servers. Optional public metadata enrichment (disabled by default) queries only public title/logo endpoints (<code>wikipedia.org</code>, <code>upload.wikimedia.org</code>, <code>iptv-org.github.io</code>) without sending credentials or playlist URLs.</li>
+        <li><strong>Local Camera Permission (Phone/Tablet QR Pairing only):</strong> <code>CAMERA</code> is requested strictly on demand to scan local LAN QR pairing codes to Android TV; no camera frames are recorded, stored, or transmitted.</li>
+        <li><strong>Strong Local Security:</strong> User credentials and sensitive playlist URLs are encrypted locally using AndroidKeyStore AES-256-GCM; parental PINs are salted and hashed locally (PBKDF2-HMAC-SHA256); Android cloud backup is disabled (<code>allowBackup="false"</code>).</li>
+        <li><strong>Google Play Billing:</strong> Optional FlexTV Pro subscription (localized Google Play annual price, 7-day free trial auto-converting to an auto-renewable annual subscription unless canceled beforehand) is handled exclusively through Google Play Billing; no payment information is collected or stored by FlexTV Studio.</li>
+        <li><strong>One-Tap GDPR Erasure:</strong> Users can erase all local app data directly inside <em>Settings &gt; Global Settings &gt; Erase all my data (GDPR)</em> or by uninstalling the app.</li>
+        <li><strong>Privacy &amp; Support Contact:</strong> <a href="mailto:novateurlabeille@gmail.com">novateurlabeille@gmail.com</a>.</li>
+      </ul>
+    </section>
+
+    <footer>
+      © FlexTV Studio — OUARZAZI SAID EI (SIRET 104 981 014 00012 · 4 RUE DES ACACIAS, 89200 AVALLON, FRANCE) — FlexTV v1.1.0 (com.flextvplayer.app) · Contact : novateurlabeille@gmail.com
+    </footer>
+  </main>
+</body>
+</html>
