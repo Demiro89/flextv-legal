@@ -1,0 +1,9 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="bbb" tvg-name="Big Buck Bunny (CC-BY)" group-title="Open Movies CC",Big Buck Bunny (Blender CC-BY)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-id="sintel" tvg-name="Sintel (CC-BY)" group-title="Open Movies CC",Sintel (Blender CC-BY)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-id="tos" tvg-name="Tears of Steel (CC-BY)" group-title="Open Movies CC",Tears of Steel (Blender CC-BY)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-id="ed" tvg-name="Elephants Dream (CC-BY)" group-title="Open Movies CC",Elephants Dream (Blender CC-BY)
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
