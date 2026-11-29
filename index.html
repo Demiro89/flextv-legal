@@ -200,7 +200,64 @@
         <li><strong>Privacy &amp; Support Contact:</strong> <a href="mailto:novateurlabeille@gmail.com">novateurlabeille@gmail.com</a>.</li>
       </ul>
     </section>
+<!-- BLOC SIGNALER UN BUG / BOITE A IDEES PRO -->
+<section id="flextv-feedback" style="max-width: 800px; margin: 32px auto; padding: 24px; border-radius: 14px; background: #161b22; color: #f0f6fc; border: 1px solid #30363d; font-family: system-ui, -apple-system, sans-serif; box-shadow: 0 8px 24px rgba(0,0,0,0.25);">
+  <h2 style="margin-top: 0; font-size: 1.35rem; color: #58a6ff;">🛠️ Signaler un bug / ✨ Boîte à idées Version Pro</h2>
+  <p style="color: #8b949e; font-size: 0.95rem; line-height: 1.5; margin-bottom: 18px;">
+    Vous avez rencontré un problème sur <strong>FlexTV Player (v1.1.0)</strong> ou vous souhaitez suggérer une nouvelle fonctionnalité pour la <strong>Version Pro</strong> ? Envoyez-nous directement votre retour ci-dessous :
+  </p>
 
+  <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 14px;">
+    <div style="flex: 1; min-width: 220px;">
+      <label for="fb-type" style="display: block; font-size: 0.85rem; color: #c9d1d9; margin-bottom: 6px;">Type de retour :</label>
+      <select id="fb-type" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #30363d; background: #0d1117; color: #f0f6fc; font-size: 0.95rem;">
+        <option value="Bug technique">🛠️ Signaler un bug technique</option>
+        <option value="Idee Version Pro">✨ Suggérer une amélioration (Version Pro)</option>
+        <option value="Question / Aide">💬 Question sur l'abonnement Pro ou l'application</option>
+      </select>
+    </div>
+
+    <div style="flex: 1; min-width: 220px;">
+      <label for="fb-device" style="display: block; font-size: 0.85rem; color: #c9d1d9; margin-bottom: 6px;">Votre appareil :</label>
+      <select id="fb-device" style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #30363d; background: #0d1117; color: #f0f6fc; font-size: 0.95rem;">
+        <option value="Android TV / Google TV">📺 Android TV / Google TV / Box TV</option>
+        <option value="Smartphone Android">📱 Smartphone Android</option>
+        <option value="Tablette Android">📟 Tablette Android</option>
+      </select>
+    </div>
+  </div>
+
+  <div style="margin-bottom: 16px;">
+    <label for="fb-msg" style="display: block; font-size: 0.85rem; color: #c9d1d9; margin-bottom: 6px;">Votre message (détaillez le bug ou l'idée d'amélioration) :</label>
+    <textarea id="fb-msg" rows="4" placeholder="Exemple : Sur Android TV, j'aimerais pouvoir trier mes chaînes favorites par dossier dans la version Pro..." style="width: 100%; box-sizing: border-box; padding: 10px; border-radius: 8px; border: 1px solid #30363d; background: #0d1117; color: #f0f6fc; font-size: 0.95rem; resize: vertical;"></textarea>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+    <button type="button" onclick="sendFlexTVFeedback()" style="background: #238636; color: #ffffff; border: none; padding: 11px 20px; border-radius: 8px; font-weight: 600; font-size: 0.95rem; cursor: pointer;">
+      📩 Envoyer mon retour au développeur
+    </button>
+    <span style="font-size: 0.85rem; color: #8b949e;">
+      Ou par e-mail direct : <a href="mailto:novateurlabeille@gmail.com" style="color: #58a6ff; text-decoration: none;">novateurlabeille@gmail.com</a>
+    </span>
+  </div>
+</section>
+
+<script>
+function sendFlexTVFeedback() {
+  var type = document.getElementById('fb-type').value;
+  var device = document.getElementById('fb-device').value;
+  var msg = document.getElementById('fb-msg').value.trim();
+  var subject = encodeURIComponent('[FlexTV v1.1.0 - ' + type + '] ' + device);
+  var body = encodeURIComponent(
+    'Type de retour : ' + type + '\n' +
+    'Appareil : ' + device + '\n' +
+    'Version : FlexTV Player v1.1.0\n\n' +
+    'Description :\n' + (msg || '(Écrivez votre message ici)')
+  );
+  window.location.href = 'mailto:novateurlabeille@gmail.com?subject=' + subject + '&body=' + body;
+}
+</script>
+<!-- FIN BLOC SIGNALER UN BUG -->
     <footer>
       © FlexTV Studio — OUARZAZI SAID EI (SIRET 104 981 014 00012 · 4 RUE DES ACACIAS, 89200 AVALLON, FRANCE) — FlexTV v1.1.0 (com.flextvplayer.app) · Contact : novateurlabeille@gmail.com
     </footer>
